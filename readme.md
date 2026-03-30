@@ -183,7 +183,7 @@ docker exec apache2-php-mariadb ls -la /var/www/html/
 
 ![pic](images/ls_directory.png)
 
-Проверьте изменения конфигурационного файла apache2.  
+Проверка изменений конфигурационного файла apache2.  
 ```bash
 docker exec apache2-php-mariadb cat /etc/apache2/sites-available/000-default.conf
 ```
